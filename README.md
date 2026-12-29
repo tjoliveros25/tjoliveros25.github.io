@@ -1,41 +1,34 @@
-# tjoliveros25.github.io
+<div align="center">
 
-My personal portfolio site: a short terminal boot intro that opens into a "mission briefing" page, plus a terminal you can reopen any time with the `>_` button or the <kbd>`</kbd> key.
+# Tristan Oliveros · Portfolio
 
-**Live:** <https://tjoliveros25.github.io>
+**Cybersecurity & CS @ Fayetteville State · ICS/SCADA team lead · VICEROY Scholar · AFROTC Det 607**
 
-## Updating the site
+[**tjoliveros25.github.io**](https://tjoliveros25.github.io) · [LinkedIn](https://www.linkedin.com/in/tristan-james-oliveros/) · [Credly](https://www.credly.com/users/tristan-james-oliveros)
 
-All content lives in one file: **[`assets/js/content.js`](assets/js/content.js)**. Edit the lists there (experience, research, projects, certs, and so on), commit, and GitHub Pages republishes in about a minute. The page and every terminal command update automatically.
+</div>
 
-On GitHub you can edit it right in the browser: open the file, click the ✏️ pencil, make your change, and commit.
+[![Portfolio home page](assets/img/screenshot-home.jpg)](https://tjoliveros25.github.io)
 
-Common updates:
+## What's inside
 
-| To… | Edit in `content.js` |
+My site opens with a short terminal boot sequence, then the mission briefing: experience, research, projects, competitions, leadership, and certifications.
+
+- **Terminal mode:** press <kbd>`</kbd> or the `>_` button. Try `whoami`, `projects`, `ctf`, or `cd research`. The red, yellow and green buttons close, minimize and maximize it.
+- **Competitions scoreboard:** 1st place at the NPower + MetLife Hackathon, NCL top 6%, the Minuteman Cyber Cup, and the VICEROY National Cyber Competition timeline.
+- **Built from scratch:** plain HTML, CSS and JavaScript. No framework, build step, trackers or outside fonts.
+- **Accessible:** keyboard navigation, a skip link, focus handling in the terminal, and reduced-motion support.
+
+[![Terminal mode showing the ctf command](assets/img/screenshot-terminal.jpg)](https://tjoliveros25.github.io)
+
+## Featured work
+
+| Project | What it is |
 |---|---|
-| Add a project | Add an entry to `projects` (`code` and `demo` links are optional) |
-| Mark a cert earned | Change its `state` from `"progress"` to `"done"` and update `when` |
-| Link a LinkedIn post | Paste the post URL into that item's `post` field (experience, research, projects, leadership). A "LinkedIn post ↗" button appears; leave it `""` to hide it |
-| Change the status box | Edit `status.label` and `status.currentOps` |
-| Add a resume button | Put a public copy (no phone number) at `assets/resume.pdf` and set `links.resume` to `"assets/resume.pdf"` |
+| [CMMC Preflight](https://github.com/tjoliveros25/cmmc-preflight) · [live](https://cmmc-preflight.vercel.app) | 1st place, NPower + MetLife Hackathon. A browser-only checker for NIST SP 800-171 settings in Terraform plans. |
+| [AFOQT Study Library](https://github.com/tjoliveros25/afoqt-study-library) | An open index of official and free AFOQT and TBAS study resources for cadets. |
+| [HTB Research Helper](https://github.com/tjoliveros25/htb-research-helper) | Evidence collection for a study on AI-generated penetration-test reports. |
 
-## How it works
+---
 
-- Plain HTML, CSS, and JavaScript. No framework, no build step, no trackers, no outside fonts.
-- **Boot intro** plays only on a visitor's first visit (about 2.5 seconds). It's skippable with the button, a click, or any key, and is skipped automatically for reduced-motion users and direct links like `/#projects`. Add `?intro` to the URL to replay it.
-- **Terminal**: `help`, `whoami`, `ls`, `projects`, `experience`, `research`, `skills`, `contact`, `cd <section>`, `clear`, `exit`. Supports ↑/↓ history and Tab completion.
-- Accessible: skip link, keyboard navigation, focus handling in the terminal dialog, and reduced-motion support.
-- Email is assembled on click so simple scrapers can't harvest it.
-
-## Publishing
-
-1. Create a **public** repo named exactly `tjoliveros25.github.io`.
-2. Push these files to its `main` branch.
-3. In the repo, go to **Settings → Pages**, set **Source** to *Deploy from a branch*, choose `main` and `/ (root)`, and save.
-
-## Keep it public-safe
-
-- No phone number or home address.
-- Research descriptions stay at resume level. Check with the lab PI before adding detail about sponsored work.
-- No government logos or seals.
+<sub>Maintaining the site: see [docs/UPDATING.md](docs/UPDATING.md). Content © Tristan Oliveros. Views are my own and do not reflect those of the U.S. Air Force or Department of Defense.</sub>
