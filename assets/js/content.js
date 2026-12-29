@@ -24,7 +24,7 @@ window.SITE = {
     linkedin: "https://www.linkedin.com/in/tristan-james-oliveros/",
     credly: "https://www.credly.com/users/tristan-james-oliveros",   // verified badges (keep the profile set to public)
     /* Email is split so simple scrapers can't read it; the page joins it on click. */
-    emailUser: "tjoliveros25",
+    emailUser: "tristan.oliveros.dev",
     emailDomain: "gmail.com",
     /* Add a public copy of your resume (with NO phone number) at assets/resume.pdf
        and set this to "assets/resume.pdf". Leave empty to hide the button. */
