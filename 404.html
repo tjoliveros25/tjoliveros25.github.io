@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 · Tristan Oliveros</title>
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <style>
+    body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #05080a; color: #b8f5c8; font: 15px/1.7 ui-monospace, Menlo, Consolas, monospace; padding: 24px; }
+    .w { max-width: 620px; width: 100%; border: 1px solid #1f3b2a; border-radius: 12px; background: #0a1210; padding: 22px 26px; }
+    .g { color: #39ff88; } .d { color: #6f9c82; } a { color: #64d2ff; }
+  </style>
+</head>
+<body>
+  <div class="w">
+    <div><span class="g">guest@oliveros:~$</span> cd <span id="p"></span></div>
+    <div>cd: no such file or directory</div>
+    <div class="d">The page you're looking for doesn't exist.</div>
+    <br>
+    <div><span class="g">guest@oliveros:~$</span> <a href="/">cd ~</a> <span class="d"># back to the home page</span></div>
+  </div>
+  <script>document.getElementById("p").textContent = location.pathname;</script>
+</body>
+</html>
