@@ -68,9 +68,12 @@
     }).join("");
 
     $("#project-list").innerHTML = S.projects.map(function (p) {
-      var links = (p.demo ? ext(p.demo, "Live demo", "btn-primary") : "") + (p.code ? ext(p.code, "View code") : "") + (p.post ? ext(p.post, "LinkedIn post") : "");
+      var rel = p.related || [];
+      var links = (p.demo ? ext(p.demo, "Live demo", "btn-primary") : "") + (p.code ? ext(p.code, "View code") : "") +
+        rel.map(function (r) { return ext(r.url, r.label); }).join("") + (p.post ? ext(p.post, "LinkedIn post") : "");
       return '<article class="card reveal"><div class="when">' + esc(p.when) + "</div><div><h3>" + esc(p.name) + "</h3>" +
         (p.award ? '<p class="award">🏆 ' + esc(p.award) + "</p>" : "") + '<p class="text">' + esc(p.text) + "</p>" +
+        rel.filter(function (r) { return r.note; }).map(function (r) { return '<p class="related">↳ ' + esc(r.note) + "</p>"; }).join("") +
         tags(p.tags) + '<div class="links">' + links + "</div></div></article>";
     }).join("");
 

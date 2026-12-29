@@ -1,6 +1,6 @@
 <div align="center">
 
-# Tristan Oliveros · Portfolio
+# Tristan James Oliveros · Portfolio
 
 **Cybersecurity & CS @ Fayetteville State · ICS/SCADA team lead · VICEROY Scholar · AFROTC Det 607**
 
@@ -27,8 +27,8 @@ My site opens with a short terminal boot sequence, then the mission briefing: ex
 |---|---|
 | [CMMC Preflight](https://github.com/tjoliveros25/cmmc-preflight) · [live](https://cmmc-preflight.vercel.app) | 1st place, NPower + MetLife Hackathon. A browser-only checker for NIST SP 800-171 settings in Terraform plans. |
 | [AFOQT Study Library](https://github.com/tjoliveros25/afoqt-study-library) | An open index of official and free AFOQT and TBAS study resources for cadets. |
-| [HTB Research Helper](https://github.com/tjoliveros25/htb-research-helper) | Evidence collection for a study on AI-generated penetration-test reports. |
+| [HTB Research Helper](https://github.com/tjoliveros25/htb-research-helper) · [v2 by @JxDog72](https://github.com/JxDog72/htb-helper-v2) | Evidence collection for a study on AI-generated penetration-test reports, continued by a research teammate as an HTB lab field notebook. |
 
 ---
 
-<sub>Maintaining the site: see [docs/UPDATING.md](docs/UPDATING.md). Content © Tristan Oliveros. Views are my own and do not reflect those of the U.S. Air Force or Department of Defense.</sub>
+<sub>Maintaining the site: see [docs/UPDATING.md](docs/UPDATING.md). Content © Tristan James Oliveros. Views are my own and do not reflect those of the U.S. Air Force or Department of Defense.</sub>

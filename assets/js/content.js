@@ -6,7 +6,7 @@
    ========================================================================== */
 
 window.SITE = {
-  name: "Tristan Oliveros",
+  name: "Tristan James Oliveros",
   handle: "tjoliveros25",
   title: "Cybersecurity student · ICS/SCADA team lead",
   tag: "// CYBERSECURITY · AFROTC",
@@ -127,7 +127,12 @@ window.SITE = {
       when: "2026 · Research tooling",
       text: "A standard-library Python utility that collects, organizes, and validates evidence (terminal logs, Nmap output, notes, screenshots) for a study on AI-generated penetration-test reports.",
       tags: ["Python", "Nmap", "Linux"],
-      code: "https://github.com/tjoliveros25/htb-research-helper"
+      code: "https://github.com/tjoliveros25/htb-research-helper",
+      // Related repos by teammates: shown as a credit line plus a button
+      related: [
+        { label: "v2 by @JxDog72", url: "https://github.com/JxDog72/htb-helper-v2",
+          note: "Continued by research teammate @JxDog72 as htb-helper-v2, an HTB lab field notebook for markdown notes, session logs, and recon capture." }
+      ]
     },
     {
       name: "AFOQT Study Library",
