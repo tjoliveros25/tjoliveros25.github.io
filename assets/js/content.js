@@ -142,12 +142,12 @@ window.SITE = {
       code: "https://github.com/tjoliveros25/afoqt-study-library"
     },
     {
-      name: "Seatsmith",
+      name: "DiningIn",
       when: "Dec 2026 · Event planning",
       text: "A free seating planner for formal events, built around a military Dining Out. Draw the room to its real size, set the tables, seat every guest, then run the door on the night. Guest lists stay in the browser.",
       tags: ["HTML", "JavaScript", "Supabase"],
       code: "https://github.com/tjoliveros25/seatsmith",
-      demo: "https://seatsmith-lemon.vercel.app/"
+      demo: "https://diningin.vercel.app/"
     },
     {
       name: "Warrior Knowledge Flight Plan",
