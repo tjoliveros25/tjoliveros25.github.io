@@ -27,6 +27,8 @@ My site opens with a short terminal boot sequence, then the mission briefing: ex
 |---|---|
 | [CMMC Preflight](https://github.com/tjoliveros25/cmmc-preflight) · [live](https://cmmc-preflight.vercel.app) | 1st place, NPower + MetLife Hackathon. A browser-only checker for NIST SP 800-171 settings in Terraform plans. |
 | [AFOQT Study Library](https://github.com/tjoliveros25/afoqt-study-library) | An open index of official and free AFOQT and TBAS study resources for cadets. |
+| [Seatsmith](https://github.com/tjoliveros25/seatsmith) · [live](https://seatsmith-lemon.vercel.app/) | A seating planner for formal events: draw the room to scale, seat every guest and run the door on the night. |
+| [Warrior Knowledge](https://github.com/tjoliveros25/det607-warrior-knowledge) · [live](https://det607-warrior-knowledge.vercel.app/) | A six-week study site for AFROTC Det 607 cadets, with flashcards, picture questions, a timeline and a practice test. |
 | [HTB Research Helper](https://github.com/tjoliveros25/htb-research-helper) · [v2 by @JxDog72](https://github.com/JxDog72/htb-helper-v2) | Evidence collection for a study on AI-generated penetration-test reports, continued by a research teammate as an HTB lab field notebook. |
 
 ---

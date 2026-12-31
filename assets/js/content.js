@@ -140,6 +140,22 @@ window.SITE = {
       text: "An open, cadet-built index of official and free resources for the AFOQT and TBAS, with an integrity policy, study tracker, and automated link checking.",
       tags: ["Docs", "GitHub Actions", "Open source"],
       code: "https://github.com/tjoliveros25/afoqt-study-library"
+    },
+    {
+      name: "Seatsmith",
+      when: "Dec 2026 · Event planning",
+      text: "A free seating planner for formal events, built around a military Dining Out. Draw the room to its real size, set the tables, seat every guest, then run the door on the night. Guest lists stay in the browser.",
+      tags: ["HTML", "JavaScript", "Supabase"],
+      code: "https://github.com/tjoliveros25/seatsmith",
+      demo: "https://seatsmith-lemon.vercel.app/"
+    },
+    {
+      name: "Warrior Knowledge Flight Plan",
+      when: "Dec 2026 · AFROTC Det 607",
+      text: "A six-week study site for the Warrior Knowledge every AFROTC cadet must know, with adaptive flashcards, official-insignia picture questions, a history timeline, a searchable study guide and a practice test. Progress stays on the cadet's device.",
+      tags: ["HTML", "CSS", "JavaScript"],
+      code: "https://github.com/tjoliveros25/det607-warrior-knowledge",
+      demo: "https://det607-warrior-knowledge.vercel.app/"
     }
   ],
 
